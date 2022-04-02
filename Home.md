@@ -29,15 +29,15 @@ The lightweight and powerful web framework using the new way for Go. Another go 
 # Overview
 
 - [Install](#Install)
-- [Examples](./Examples)
+- [Examples](https://github.com/go-the-way/anoweb/wiki/Examples)
 - [Quickstart](#Quickstart)
-- [Application](./Application)
-- [Configuration](./Configuration)
-- [Router](./Configuration)
-- [GroupRouter](./GroupRouter)
-- [Middleware](./Middleware)
-- [Session](./Session)
-- [Render](./Render)
+- [Application](https://github.com/go-the-way/anoweb/wiki/Application)
+- [Configuration](https://github.com/go-the-way/anoweb/wiki/Configuration)
+- [Router](https://github.com/go-the-way/anoweb/wiki/Router)
+- [GroupRouter](https://github.com/go-the-way/anoweb/wiki/GroupRouter)
+- [Middleware](https://github.com/go-the-way/anoweb/wiki/Middleware)
+- [Session](https://github.com/go-the-way/anoweb/wiki/Session)
+- [Render](https://github.com/go-the-way/anoweb/wiki/Render)
 - [Dependencies](./Dependencies)
 - [Thanks](#Thanks)
 
