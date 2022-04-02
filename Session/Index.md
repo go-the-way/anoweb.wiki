@@ -1,1 +1,0 @@
-_**Welcome to the anoweb Session wiki!**_
