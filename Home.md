@@ -34,7 +34,7 @@ The lightweight and powerful web framework using the new way for Go. Another go 
 - [Application](https://github.com/go-the-way/anoweb/wiki/Application)
 - [Configuration](https://github.com/go-the-way/anoweb/wiki/Configuration)
 - [Router](https://github.com/go-the-way/anoweb/wiki/Router)
-- [GroupRouter](https://github.com/go-the-way/anoweb/wiki/GroupRouter)
+- [RouterGroup](https://github.com/go-the-way/anoweb/wiki/RouterGroup)
 - [Middleware](https://github.com/go-the-way/anoweb/wiki/Middleware)
 - [Session](https://github.com/go-the-way/anoweb/wiki/Session)
 - [Render](https://github.com/go-the-way/anoweb/wiki/Render)
